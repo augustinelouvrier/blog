@@ -123,7 +123,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: blog # blog_name will be displayed in your blog page
-blog_description: the chemistry of cosmetics, skincare and fragrance
+blog_description: chemistry from the literature and the lab, from polymers and recycling to cosmetics
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -329,7 +329,7 @@ jekyll-archives:
     enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
 display_tags: [] # these tags will be displayed on the front page of your blog
-display_categories: ["long", "short"] # these categories will be displayed on the front page of your blog
+display_categories: ["long", "short", "lab"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar

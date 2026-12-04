@@ -29,13 +29,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm Augustine, a third year MChem student at Imperial College London. I am interested in the areas of cosmetics and skincare as well as sustainability and polymer recycling.
+I'm Augustine, a third year MChem student at Imperial College London. I'm interested in polymers, sustainability and recycling, as well as the chemistry behind everyday products like cosmetics and skincare.
 
-My blog unpacks the chemistry of cosmetic formulation from the peer-reviewed literature. Polymers run through a lot of it, from thickeners to film formers, and a recent lab project depolymerising polystyrene back to styrene got me interested in how polymers are made, broken down and reused.
+My blog digs into chemistry I find interesting, usually starting from the peer-reviewed literature. Some posts unpack research papers, some break chemistry topics down into simpler terms for anyone to learn from, and some are write-ups of my own lab work. A recent lab project, identifying plastics from their NIR spectra and depolymerising polystyrene back to styrene, got me especially interested in how polymers are made, broken down and reused.
 
-In this blog I want to write about anything that piques my interest in this field. I want to push my limits of chemical understanding by exploring actual research papers and trying to digest the information in the form of a blog. I also want to create some articles where I break down chemistry topics into simpler terms for anyone to learn from.
+Writing these posts is a way for me to push the limits of my chemical understanding by working through actual research and trying to explain it clearly.
 
-Besides chemistry, I enjoy drawing and painting, cooking, and sailing. Last year I was scretary and am now the vice commodore of the Imperial College Sailing Club. 
+Besides chemistry, I enjoy drawing and painting, cooking, and sailing. Last year I was secretary and am now the vice commodore of the Imperial College Sailing Club.
 
 <div style="clear: both;"></div>
 

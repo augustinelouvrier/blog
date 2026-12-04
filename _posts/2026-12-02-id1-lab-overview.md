@@ -4,7 +4,7 @@ title: "ID1 lab overview: identifying and recycling plastics"
 date: 2026-12-02 10:00:00
 description: Two weeks in the lab, first training machine learning models to identify plastics from their NIR spectra, then depolymerising polystyrene back to styrene and upcycling it.
 tags: recycling spectroscopy machine-learning polystyrene
-categories: long
+categories: lab
 ---
 
 ### Week 1
